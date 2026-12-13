@@ -149,3 +149,4 @@ full:iozih459jld.qfqt6akxc3.ioriveredge.net
 # --- FunPay: funpay.com blocked direct from RU ISP (timeout), tunnel 200 in 1 s 2026-11-18
 domain:funpay.com
 domain:xda-developers.com
+domain:myheritage.com
