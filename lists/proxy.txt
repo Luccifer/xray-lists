@@ -151,4 +151,3 @@ domain:funpay.com
 domain:xda-developers.com
 domain:myheritage.com
 domain:szukajwarchiwach.gov.pl
-domain:minibullterrier.ru
