@@ -153,3 +153,7 @@ domain:myheritage.com
 domain:szukajwarchiwach.gov.pl
 domain:virustotal.com
 domain:jetbrains.com
+domain:archival-services.gov.ge
+domain:archive.gov.ge
+domain:nplg.gov.ge
+full:vivaldi.dspl.ru
