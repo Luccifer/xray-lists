@@ -158,3 +158,4 @@ domain:archive.gov.ge
 domain:nplg.gov.ge
 full:vivaldi.dspl.ru
 domain:play.google.com
+domain:cloud.nginxui.com
